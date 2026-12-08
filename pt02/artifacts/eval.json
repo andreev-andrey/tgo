@@ -1,0 +1,16 @@
+{
+  "words": 2000,
+  "bigram": {
+    "alpha": 0.01,
+    "tokens": 1999,
+    "nats_total": 16308.2212,
+    "nats_per_word": 8.1541,
+    "ppl_per_word": 3477.6449
+  },
+  "tiny": {
+    "tokens": 3605,
+    "nats_total": 15707.4401,
+    "nats_per_word": 7.8537,
+    "ppl_per_word": 2575.2968
+  }
+}
