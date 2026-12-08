@@ -13,7 +13,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-CORPUS_URL = "https://githubusercontent.com"
+CORPUS_URL = "https://raw.githubusercontent.com/nevmenandr/word2vec-russian-novels/master/books_before/WarAndPeace.txt"
 
 
 def set_seed(seed: int = 42):
@@ -337,8 +337,7 @@ def main():
     if not bpe_path.exists():
         raise FileNotFoundError(f"Не найден файл BPE-токенизатора: {bpe_path}")
 
-    pt01_corpus = base_dir.parent / "pt01" / "corpus.txt"
-    corpus_path = pt01_corpus if pt01_corpus.exists() else (base_dir / "corpus.txt")
+    corpus_path = base_dir / "corpus.txt"
 
     seed = 42
     set_seed(seed)
